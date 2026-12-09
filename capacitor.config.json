@@ -1,0 +1,11 @@
+{
+  "appId": "com.example.maparmy",
+  "appName": "Map Army",
+  "webDir": "www",
+  "server": {
+    "url": "https://www.map.army/",
+    "allowNavigation": ["map.army", "*.map.army"],
+    "cleartext": false
+  },
+  "android": { "allowMixedContent": false }
+}
